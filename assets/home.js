@@ -11,6 +11,14 @@ class Component {
     }, 65);
   }
   componentWillUnmount() { if (this._timer) clearInterval(this._timer); }
+  ring(lit, color, n) {
+    var out = [];
+    for (var i = 0; i < n; i++) {
+      var a = (90 - i * 360 / n) * Math.PI / 180, on = i < lit, s = on ? 8 : 3.6;
+      out.push({ style: 'position:absolute;border-radius:50%;left:' + (50 + 42 * Math.cos(a)).toFixed(2) + '%;top:' + (50 - 42 * Math.sin(a)).toFixed(2) + '%;width:' + s + '%;height:' + s + '%;transform:translate(-50%,-50%);background-color:' + (on ? color : '#3A4350') + ';transition:background-color .45s ease,width .45s ease,height .45s ease' });
+    }
+    return out;
+  }
   bar(lit, color, size, n, delay) {
     var out = [];
     var count = n || 20;
@@ -172,18 +180,18 @@ class Component {
     var t = ((this.state && this.state.t) || 0) / 1.7;
     function ease(p) { p = Math.max(0, Math.min(1, p)); return 1 - Math.pow(1 - p, 3); }
     var step = t < 12 ? 1 : t < 28 ? 2 : t < 50 ? 3 : 4;
-    var picked = t < 12 ? 0 : Math.min(8, Math.floor((t - 12) / 1.6) + 1);
+    var picked = t < 12 ? 0 : Math.min(7, Math.floor((t - 12) / 1.6) + 1);
     var load = Math.round(34 + 78 * ease((t - 28) / 20));
     var ready = Math.round(78 - 24 * ease((t - 50) / 26));
     var lit = Math.round(ready / 5);
     var color = ready >= 75 ? '#3DDC97' : '#F5C542';
-    var pills = [];
+    var pills = [], EC = ['#8FBBE8', '#8FBBE8', '#4FE0F0', '#4FE0F0', '#B5E853', '#B5E853', '#F5B83D'];
     for (var i = 1; i <= 10; i++) {
-      var on = i === picked;
-      pills.push({ n: i, style: 'flex:1;height:38px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:900;' + (on ? 'background:#3DDC97;color:#000000;transform:scale(1.14);box-shadow:0 0 0 5px rgba(61,220,151,0.18),0 0 28px rgba(61,220,151,0.65)' : 'background:#1A1C1E;color:#8E969C') });
+      var on = i <= picked, last = i === picked;
+      pills.push({ n: i, style: 'width:22px;height:22px;border-radius:50%;flex:none;' + (on ? 'background-color:' + EC[i - 1] + (last ? ';transform:scale(1.3);box-shadow:0 0 22px ' + EC[i - 1] : '') : 'background-color:#3A4350') });
     }
-    var drain = [];
-    for (var j = 0; j < 20; j++) drain.push({ style: 'border-radius:50%;flex:none;background-color:' + (j < lit ? color : '#24272A') + (j >= lit && j < 16 ? ';transform:scale(.7)' : '') });
+    var effortWord = picked >= 7 ? '7 \u00b7 Very hard' : 'How hard was it?';
+    var drain = this.ring(lit, color, 20);
     var titles = [
       ['You finish a heavy session', 'Low heart rate between sets, so heart rate alone calls it a 34.'],
       ['You rate it 1 to 10', 'On your Watch when Apple’s Workout app asks, or later in Throttle.'],
@@ -236,7 +244,7 @@ class Component {
       tipStyle: 'position:absolute;top:-46px;' + (cx > 55 ? 'right:' + Math.max(0, 100 - cx - 16).toFixed(1) + '%' : 'left:' + Math.max(0, cx - 16).toFixed(1) + '%') + ';display:flex;flex-direction:column;background:#17191B;border:1px solid #2A2F33;border-radius:12px;padding:6px 12px;white-space:nowrap',
       sports: ['Strength', 'HIIT', 'Cycling', 'Swimming', 'Hiking', 'Rowing', 'Yoga', 'Walking'],
       caption: titles[step - 1][0] + '. ' + titles[step - 1][1],
-      steps: steps, pills: pills, load: load, ready: ready, drain: drain,
+      steps: steps, effortWord: effortWord, pills: pills, load: load, ready: ready, drain: drain,
       loadStyle: 'font-size:30px;font-weight:900;line-height:1;color:' + (load > 34 ? '#3DDC97' : '#F5F7F8') + (load > 34 && load < 112 ? ';text-shadow:0 0 22px rgba(61,220,151,0.8)' : ''),
       readyCard: 'border-radius:22px;padding:20px 22px;display:flex;flex-direction:column;gap:12px;border:1px solid ' + (dropped > 0 ? '#4A3620' : '#24382E') + ';background-color:' + (dropped > 0 ? '#17130E' : '#101A15') + ';box-shadow:0 0 ' + (dropped > 0 && dropped < 24 ? 46 : 0) + 'px rgba(242,154,74,0.28)',
       drop: dropped > 0 ? 'Load −' + dropped : 'Before training',
