@@ -11,6 +11,17 @@ class Component {
     }, 65);
   }
   componentWillUnmount() { if (this._timer) clearInterval(this._timer); }
+  heroRing(v, kind) {
+    var out = [], n = 20, lit = Math.round(v / 5);
+    function mix(a, b, p) { return 'rgb(' + a.map(function (x, k) { return Math.round(x + (b[k] - x) * p); }).join(',') + ')'; }
+    for (var i = 0; i < n; i++) {
+      var a = (90 - i * 360 / n) * Math.PI / 180, on = i < lit, hollow = kind === 'load' && !on && i >= 12;
+      var s = on ? 9 : hollow ? 8 : 3.6;
+      var c = kind === 'load' ? '#6CB8F5' : mix([197, 220, 80], [95, 208, 104], i / (n - 1));
+      out.push({ style: 'position:absolute;border-radius:50%;box-sizing:border-box;left:' + (50 + 42 * Math.cos(a)).toFixed(2) + '%;top:' + (50 - 42 * Math.sin(a)).toFixed(2) + '%;width:' + s + '%;height:' + s + '%;transform:translate(-50%,-50%);transition:background-color .5s ease,width .5s ease,height .5s ease;' + (on ? 'background-color:' + c : hollow ? 'background-color:rgba(0,0,0,0);border:1.5px solid #6CB8F5' : 'background-color:#3A4350') });
+    }
+    return out;
+  }
   ring(lit, color, n) {
     var out = [];
     for (var i = 0; i < n; i++) {
@@ -185,6 +196,11 @@ class Component {
     var ready = Math.round(78 - 24 * ease((t - 50) / 26));
     var lit = Math.round(ready / 5);
     var color = ready >= 75 ? '#3DDC97' : '#F5C542';
+    var hp = ease((((this.state && this.state.t) || 0) - 14) / 110);
+    var hT = Math.round(71 * hp), hR = Math.round(88 - 12 * hp);
+    var heroT = { value: hT, dots: this.heroRing(hT, 'load'), word: (hT < 63 ? 'Below range' : 'In range') + ', range 63 to 100%' };
+    var heroR = { value: hR, dots: this.heroRing(hR, 'ready'), word: 'Strong, from 88' };
+    var heroS = { value: 78, dots: this.heroRing(78, 'sleep'), word: 'Usual' };
     var pills = [], EC = ['#8FBBE8', '#8FBBE8', '#4FE0F0', '#4FE0F0', '#B5E853', '#B5E853', '#F5B83D'];
     for (var i = 1; i <= 10; i++) {
       var on = i <= picked, last = i === picked;
@@ -244,7 +260,7 @@ class Component {
       tipStyle: 'position:absolute;top:-46px;' + (cx > 55 ? 'right:' + Math.max(0, 100 - cx - 16).toFixed(1) + '%' : 'left:' + Math.max(0, cx - 16).toFixed(1) + '%') + ';display:flex;flex-direction:column;background:#17191B;border:1px solid #2A2F33;border-radius:12px;padding:6px 12px;white-space:nowrap',
       sports: ['Strength', 'HIIT', 'Cycling', 'Swimming', 'Hiking', 'Rowing', 'Yoga', 'Walking'],
       caption: titles[step - 1][0] + '. ' + titles[step - 1][1],
-      steps: steps, effortWord: effortWord, pills: pills, load: load, ready: ready, drain: drain,
+      steps: steps, heroT: heroT, heroR: heroR, heroS: heroS, effortWord: effortWord, pills: pills, load: load, ready: ready, drain: drain,
       loadStyle: 'font-size:30px;font-weight:900;line-height:1;color:' + (load > 34 ? '#3DDC97' : '#F5F7F8') + (load > 34 && load < 112 ? ';text-shadow:0 0 22px rgba(61,220,151,0.8)' : ''),
       readyCard: 'border-radius:22px;padding:20px 22px;display:flex;flex-direction:column;gap:12px;border:1px solid ' + (dropped > 0 ? '#4A3620' : '#24382E') + ';background-color:' + (dropped > 0 ? '#17130E' : '#101A15') + ';box-shadow:0 0 ' + (dropped > 0 && dropped < 24 ? 46 : 0) + 'px rgba(242,154,74,0.28)',
       drop: dropped > 0 ? 'Load −' + dropped : 'Before training',
