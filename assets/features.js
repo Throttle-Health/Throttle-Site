@@ -11,6 +11,14 @@ class Component {
     }, 65);
   }
   componentWillUnmount() { if (this._timer) clearInterval(this._timer); }
+  ring(lit, color, n) {
+    var out = [];
+    for (var i = 0; i < n; i++) {
+      var a = (90 - i * 360 / n) * Math.PI / 180, on = i < lit, s = on ? 8 : 3.6;
+      out.push({ style: 'position:absolute;border-radius:50%;left:' + (50 + 42 * Math.cos(a)).toFixed(2) + '%;top:' + (50 - 42 * Math.sin(a)).toFixed(2) + '%;width:' + s + '%;height:' + s + '%;transform:translate(-50%,-50%);background-color:' + (on ? color : '#3A4350') + ';transition:background-color .45s ease,width .45s ease,height .45s ease' });
+    }
+    return out;
+  }
   bar(lit, color, size, n, delay) {
     var out = [];
     var count = n || 20;
@@ -160,9 +168,8 @@ class Component {
     var GC = ['#F5F7F8', '#5FD068', '#6CB8F5', '#B79CFF', '#F2A55F', '#F28B9B'];
     var gi = (4 + Math.floor(((this.state && this.state.r) || 0) / 26)) % 6;
     v.goals = [
-      { name: 'Steps', icon: '../assets/icons/steps.svg', value: '8,420', pct: '84%', note: 'Today so far, goal 10,000', dots: this.bar(17, GC[0], 10, 20, 200) },
-      { name: 'Running', icon: '../assets/icons/goal-run.svg', value: '22.0 km', pct: '73%', note: 'This week so far, goal 30 km', dots: this.bar(15, GC[gi], 10, 20, 500) },
-      { name: 'Intensity minutes', icon: '../assets/icons/steps.svg', value: '310 min', pct: '78%', note: 'This week so far, goal 400', dots: this.bar(16, GC[1], 10, 20, 800) }
+      { name: 'Running', icon: '../assets/icons/goal-run.svg', value: '22.0 km', of: 'of 30 km', pct: '73%', note: 'This week so far', dots: this.ring(15, GC[gi], 20) },
+      { name: 'Steps', icon: '../assets/icons/steps.svg', value: '8,420', of: 'of 10,000', pct: '84%', note: 'Today so far', dots: this.ring(17, GC[1], 20) }
     ];
     v.swatches = GC.map(function (c, k) { return { style: 'width:22px;height:22px;border-radius:50%;flex:none;background:' + c + ';box-shadow:0 0 0 3px #0E0F10,0 0 0 ' + (k === gi ? '5px ' + c : '5px rgba(0,0,0,0)') + ';transition:box-shadow .3s' }; });
     return v;
