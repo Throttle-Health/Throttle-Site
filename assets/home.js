@@ -18,7 +18,7 @@ class Component {
       var a = (90 - i * 360 / n) * Math.PI / 180, on = i < lit, hollow = kind === 'load' && !on && i >= 12;
       var s = on ? 9 : hollow ? 8 : 3.6;
       var c = kind === 'load' ? '#6CB8F5' : mix([197, 220, 80], [95, 208, 104], i / (n - 1));
-      out.push({ style: 'position:absolute;border-radius:50%;box-sizing:border-box;left:' + (50 + 42 * Math.cos(a)).toFixed(2) + '%;top:' + (50 - 42 * Math.sin(a)).toFixed(2) + '%;width:' + s + '%;height:' + s + '%;transform:translate(-50%,-50%);transition:background-color .5s ease,width .5s ease,height .5s ease;' + (on ? 'background-color:' + c : hollow ? 'background-color:rgba(0,0,0,0);border:1.5px solid #6CB8F5' : 'background-color:#3A4350') });
+      out.push({ style: 'position:absolute;border-radius:50%;box-sizing:border-box;left:' + (50 + 42 * Math.cos(a)).toFixed(2) + '%;top:' + (50 - 42 * Math.sin(a)).toFixed(2) + '%;width:' + s + '%;height:' + s + '%;transform:translate(-50%,-50%);transition:background-color .5s ease,width .5s ease,height .5s ease;' + (on ? 'background-color:' + c + ';--g:' + c + ';box-shadow:0 0 5px 1px ' + c + ';animation:breathe 3.6s ease-in-out infinite;animation-delay:' + (-i * 0.18).toFixed(2) + 's' : hollow ? 'background-color:rgba(0,0,0,0);border:1.5px solid #6CB8F5' : 'background-color:#3A4350') });
     }
     return out;
   }
