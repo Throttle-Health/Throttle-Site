@@ -20,7 +20,9 @@ class Component {
     for (var i = 0; i < n; i++) {
       var a = (90 - i * 360 / n) * Math.PI / 180, on = i < lit, small = !on && i < lost, hollow = kind === 'load' && !on && i >= lo && i <= hi;
       var s = on ? 9 : hollow ? 8 : small ? 4.6 : 3.6;
-      var c = kind === 'load' ? '#6CB8F5' : mix([197, 220, 80], [95, 208, 104], i / (n - 1));
+      // The score bands of the app (ScoreBand): each band runs from the band below to its own colour.
+      var band = v >= 75 ? [[197, 220, 80], [95, 208, 104]] : v >= 50 ? [[240, 166, 64], [248, 214, 74]] : [[232, 98, 72], [240, 166, 64]];
+      var c = kind === 'load' ? '#6CB8F5' : mix(band[0], band[1], i / (n - 1));
       out.push({ style: 'position:absolute;border-radius:50%;box-sizing:border-box;left:' + (50 + 42 * Math.cos(a)).toFixed(2) + '%;top:' + (50 - 42 * Math.sin(a)).toFixed(2) + '%;width:' + s + '%;height:' + s + '%;transform:translate(-50%,-50%);transition:background-color .5s ease,width .5s ease,height .5s ease;' + (on ? 'background-color:' + c + ';--g:' + c + ';box-shadow:0 0 8px 2px ' + c + ';animation:breathe 3.6s ease-in-out infinite;animation-delay:' + (-i * 0.18).toFixed(2) + 's' : small ? 'background-color:' + c + ';box-shadow:0 0 6px 1px ' + c : hollow ? 'background-color:rgba(0,0,0,0);border:1.5px solid #8CC0EF;box-shadow:0 0 7px 1px rgba(108,184,245,0.55)' : 'background-color:#2E3740') });
     }
     return out;
@@ -210,7 +212,7 @@ class Component {
       pills.push({ n: i, style: 'width:22px;height:22px;border-radius:50%;flex:none;' + (on ? 'background-color:' + EC[i - 1] + (last ? ';transform:scale(1.3);box-shadow:0 0 22px ' + EC[i - 1] : '') : 'background-color:#3A4350') });
     }
     var effortWord = picked >= 7 ? '7 \u00b7 Very hard' : 'How hard was it?';
-    var drain = this.ring(lit, color, 20);
+    var drain = this.heroRing(ready, 'ready', 78);
     var titles = [
       ['You finish a heavy session', 'Low heart rate between sets, so heart rate alone calls it a 34.'],
       ['You rate it 1 to 10', 'On your Watch when Apple’s Workout app asks, or later in Throttle.'],

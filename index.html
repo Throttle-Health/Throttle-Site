@@ -39,6 +39,7 @@ a{color:#55D6F2}a:hover{color:#9BE8F8}
 .pstep b{display:block;font-size:17px;font-weight:700;color:#F5F7F8;margin-bottom:4px}
 .pstep span{font-size:16px;line-height:1.5;color:#8E969C}
 @media (max-width:440px){.words{gap:16px!important;font-size:12px!important;letter-spacing:.1em!important}}
+@media (max-width:760px){.trio{grid-template-columns:repeat(2,minmax(0,1fr))!important}.trio>img{grid-column:1/-1}}
 .dotw{display:inline-flex;align-items:center;gap:10px}
 .dotw i{width:10px;height:10px;border-radius:50%;display:inline-block}
 .label{font-size:12px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;margin:0}
@@ -162,7 +163,7 @@ html{scroll-behavior:smooth}
 <a class="dotw" href="#plans" style="color: #6CB8F5; text-decoration: none"><i style="background: #6CB8F5"></i>Run plans</a>
 <a class="dotw" href="#hybrid" style="color: #3DDC97; text-decoration: none"><i style="background: #3DDC97"></i>Hybrid</a>
 </div>
-<p class="lead">Throttle tells you how recovered you are, how much training today can take and how you slept. Lifting counts too, through the effort you rate, and your run plan follows it.</p>
+<p class="lead">Throttle tells you how recovered you are, how much training today can take and how you slept. Lifting counts too, through the effort you rate, and your run plan takes it into account.</p>
 <div id="get" style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px">
 <a href="https://apps.apple.com/app/throttle-health-training/id6831547958" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; justify-content: center; height: 56px; padding: 0 26px; border-radius: 14px; background: #F5F7F8; color: #000000; font-size: 16px; font-weight:700; text-decoration: none; white-space: nowrap">Download on the App Store</a>
 <span style="font-size: 15px; color: #8E969C; line-height: 1.4">Free download.<br>No account needed.</span>
@@ -197,10 +198,39 @@ html{scroll-behavior:smooth}
 </section>
 </div>
 
+<section id="plans" style="border-top: 1px solid #141618; padding: 104px 0" aria-label="Run plans">
+<div class="wrap split">
+<div class="rv" style="display: flex; flex-direction: column; gap: 22px">
+<p class="label dotw" style="gap: 12px; color: #6CB8F5"><i style="background: #6CB8F5"></i>Run plans <span style="font-size: 11px; font-weight:700; letter-spacing: 0.12em; color: #8EA8FF; background: rgba(79,123,255,0.14); padding: 6px 10px; border-radius: 999px">PRO</span></p>
+<h2 class="h2">A plan that follows your Readiness.</h2>
+<p class="body">Pick 5K, 10K, half marathon or marathon, a Hybrid race, or Add running next to your gym sessions. Tell it the days you can run and the days you lift. Your own sessions stay as they are, and the plan works around them.</p>
+<div class="psteps"><div class="pstep"><div><b>From 5K to marathon</b><span>Or a Hybrid race. Built around the days you lift.</span></div></div><div class="pstep"><div><b>Your Watch runs along</b><span>Every step, and a word when you go too fast.</span></div></div><div class="pstep"><div><b>Easier when you need it</b><span>Most days your run stays as planned. When your Readiness is low, today's hard run becomes an easy one, and the hard run moves later in the week if it fits. You see why. Never harder.</span></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 12px; padding: 20px 22px; border: 1px solid #1E2124; border-radius: 22px">
+<span style="font-size: 16px; font-weight:700">Hybrid race</span>
+<div style="display: flex; gap: 8px; flex-wrap: wrap"><span class="chip">Solo · 8 runs, 8 stations</span><span class="chip">Pair · 8 runs together</span><span class="chip">Team of 4 · 2 runs each</span><span class="chip">Custom</span></div>
+<span style="font-size: 15px; line-height: 1.5; color: #8E969C">The plan trains your running. The stations stay yours.</span>
+</div>
+<p class="body" style="font-size: 15px">Today and tomorrow wait on your Apple Watch, step by step. Works on Series 6 and newer, SE 2 and newer, and every Ultra. Don't want a plan? Switch plans off.</p>
+</div>
+<div class="rv" style="position: relative; display: flex; justify-content: center">
+<div class="glow" aria-hidden="true" style="position: absolute; inset: 10% 5%; background: radial-gradient(closest-side, rgba(108,184,245,0.16), rgba(0,0,0,0)); filter: blur(30px)"></div>
+<img src="assets/wrist-plan-warmup.jpg" alt="A plan run on an Apple Watch Ultra: the warm-up step with 14:53 to go, the bar of every step above it, heart rate 72, Good, and Stay under 150." style="position: relative; max-width: 560px; display: block; width: 100%; height: auto; border-radius: 30px; border: 1px solid #2A2F33; box-shadow: 0 30px 90px rgba(0,0,0,0.7)">
+</div>
+</div>
+<div class="wrap rv trio" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; align-items: start; margin-top: 56px">
+<div class="shot"><div style="padding-top: 137.4%"><img src="assets/plan-ready.jpg" alt="A new Hybrid race plan in Throttle: 12 weeks to race day as columns, 3 runs a week, 33 km in the longest week, a race day goal of 3:55 per km, and the first week with short repeats, an easy run and a long run." loading="lazy" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></div></div>
+<div class="shot"><div style="padding-top: 149.2%"><img src="assets/plan-easy-run.jpg" alt="Today's run in a Hybrid race plan, week 1 of 16: an easy run of 45 minutes with heart rate under 150, why this run, how it should feel on a scale of 1 to 10, and every step." loading="lazy" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></div></div>
+<img src="assets/wrist-plan-repeats.jpg" alt="Short repeats from a Hybrid race plan on an Apple Watch Ultra: warm up 15 minutes, 6 times hard and walk or jog, cool down 10 minutes." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto; border-radius: 30px; border: 1px solid #2A2F33; box-shadow: 0 30px 90px rgba(0,0,0,0.7)">
+</div>
+</section>
+
 <section style="border-top: 1px solid #141618; padding: 104px 0" id="recovery" aria-label="Recovery">
 <div class="wrap split">
 <div class="rv" style="display: flex; justify-content: center">
-<div class="shot" style="max-width: 420px"><div style="padding-top: 132.0%"><img src="assets/readiness.png" alt="The Readiness screen in Throttle: a ring of dots at 76 percent, the curve of the day with sleep, stress and a workout marked on it, the stress line under it, and the rows that built the score: Recovery plus 90, Leftover effort, Daily movement minus 6 and Time awake minus 7." style="--pan: -52.3%"></div></div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; width: 100%">
+<div class="shot"><div style="padding-top: 138.3%"><img src="assets/readiness-now.jpg" alt="The Readiness screen in Throttle: a ring of glowing dots at 68 percent, Solid, from 72 this morning. Under it a card in plain words, A better morning than most, and what came off since the morning: time awake and stress." loading="lazy" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; animation: none"></div></div>
+<div class="shot" style="margin-top: 56px"><div style="padding-top: 127.3%"><img src="assets/sleep-now.jpg" alt="The Sleep screen in Throttle: a Sleep score of 89 percent, above usual. Under it a card in plain words, Right where you usually are, with the heart rate of the night." loading="lazy" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; animation: none"></div></div>
+</div>
 </div>
 <div class="rv" style="display: flex; flex-direction: column; gap: 22px">
 <p class="label dotw" style="color: #8B9BFF"><i style="background: #8B9BFF"></i>Recovery</p>
@@ -211,28 +241,6 @@ html{scroll-behavior:smooth}
 </div>
 </section>
 
-<section id="plans" style="border-top: 1px solid #141618; padding: 104px 0" aria-label="Run plans">
-<div class="wrap split">
-<div class="rv" style="display: flex; flex-direction: column; gap: 22px">
-<p class="label dotw" style="gap: 12px; color: #6CB8F5"><i style="background: #6CB8F5"></i>Run plans <span style="font-size: 11px; font-weight:700; letter-spacing: 0.12em; color: #8EA8FF; background: rgba(79,123,255,0.14); padding: 6px 10px; border-radius: 999px">PRO</span></p>
-<h2 class="h2">A plan that follows your Readiness.</h2>
-<p class="body">Pick 5K, 10K, half marathon or marathon, a Hybrid race, or Add running next to your gym sessions. Tell it the days you can run and the days you lift. Your own sessions stay as they are, and the plan works around them.</p>
-<div class="psteps"><div class="pstep"><div><b>From 5K to marathon</b><span>Or a Hybrid race. Built around the days you lift.</span></div></div><div class="pstep"><div><b>Your Watch runs along</b><span>Every step, and a word when you go too fast.</span></div></div><div class="pstep"><div><b>Easier when you need it</b><span>Each morning your Readiness decides whether a run gets lighter, never harder, and you see why.</span></div></div></div>
-<div style="display: flex; flex-direction: column; gap: 12px; padding: 20px 22px; border: 1px solid #1E2124; border-radius: 22px">
-<span style="font-size: 16px; font-weight:700">Hybrid race</span>
-<div style="display: flex; gap: 8px; flex-wrap: wrap"><span class="chip">Solo · 8 runs, 8 stations</span><span class="chip">Pair · 8 runs together</span><span class="chip">Team of 4 · 2 runs each</span><span class="chip">Custom</span></div>
-<span style="font-size: 15px; line-height: 1.5; color: #8E969C">The plan trains your running. The stations stay yours.</span>
-</div>
-<p class="body" style="font-size: 15px">Today and tomorrow wait on your Apple Watch, step by step. Don't want a plan? Switch plans off.</p>
-</div>
-<div class="rv">
-<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start">
-<div class="shot"><div style="padding-top: 137.4%"><img src="assets/plan-ready.jpg" alt="A new Hybrid race plan in Throttle: 12 weeks to race day as columns, 3 runs a week, 33 km in the longest week, a race day goal of 3:55 per km, and the first week with short repeats, an easy run and a long run." loading="lazy" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></div></div>
-<div class="shot" style="margin-top: 56px"><div style="padding-top: 149.2%"><img src="assets/plan-easy-run.jpg" alt="Today's run in a Hybrid race plan, week 1 of 16: an easy run of 45 minutes with heart rate under 150, why this run, how it should feel on a scale of 1 to 10, and every step." loading="lazy" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></div></div>
-</div>
-</div>
-</div>
-</section>
 
 <section id="hybrid" style="border-top: 1px solid #141618; padding: 104px 0" aria-label="How effort works">
 <div class="wrap split">
@@ -240,7 +248,7 @@ html{scroll-behavior:smooth}
 <p class="label dotw" style="color: #3DDC97"><i style="background: #3DDC97"></i>Hybrid</p>
 <h2 class="h2">Heavy lifts count.</h2>
 <p class="body">Heart rate works for a steady run. For a heavy squat day it's useless: it drops between sets, so most apps call your leg day an easy day. In Throttle you rate the session 1 to 10, and Throttle counts the higher of your heart rate load and your effort load.</p>
-<div class="psteps"><div class="pstep"><div><b>Heart rate only</b><span>After lifting or a class, your heart rate misses part of the work.</span></div></div><div class="pstep"><div><b>With your effort</b><span>Rate how hard it was, and Readiness counts all of it. Your run plan follows.</span></div></div><div class="pstep"><div><b>Runs and stations</b><span>Record a Hybrid run on your Apple Watch and see each part on its own.</span></div></div></div>
+<div class="psteps"><div class="pstep"><div><b>Heart rate only</b><span>After lifting or a class, your heart rate misses part of the work.</span></div></div><div class="pstep"><div><b>With your effort</b><span>Rate how hard it was, and Readiness counts all of it. Your run plan takes it into account.</span></div></div><div class="pstep"><div><b>Runs and stations</b><span>Record a Hybrid run on your Apple Watch and see each part on its own.</span></div></div></div>
 <p style="margin: 0; font-size: 17px; font-weight:600; color: #3DDC97; min-height: 52px"><span data-bind="[[&quot;text&quot;,&quot;{{caption}}&quot;]]">Readiness drops with it. So the advice you get fits what you actually did.</span></p>
 </div>
 <div class="rv">
@@ -271,8 +279,8 @@ html{scroll-behavior:smooth}
 <span style="font-size:15px;font-weight:600;color:#E08A3C" data-bind="[[&quot;style&quot;,&quot;{{dropStyle}}&quot;]]"><span data-bind="[[&quot;text&quot;,&quot;{{drop}}&quot;]]">Load −24</span></span>
 </div>
 <div style="position: relative; width: 62%; max-width: 210px; margin: 6px auto 4px"><div style="position: relative; width: 100%; height: 0; padding-top: 100%">
-<span style="position:absolute;border-radius:50%;left:50.00%;top:8.00%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F5C542;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.0.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:62.98%;top:10.06%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F5C542;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.1.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:74.69%;top:16.02%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F5C542;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.2.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:83.98%;top:25.31%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F5C542;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.3.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:89.94%;top:37.02%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F5C542;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.4.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:92.00%;top:50.00%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F5C542;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.5.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:89.94%;top:62.98%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F5C542;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.6.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:83.98%;top:74.69%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F5C542;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.7.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:74.69%;top:83.98%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F5C542;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.8.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:62.98%;top:89.94%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F5C542;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.9.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:50.00%;top:92.00%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F5C542;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.10.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:37.02%;top:89.94%;width:3.6%;height:3.6%;transform:translate(-50%,-50%);background-color:#3A4350;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.11.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:25.31%;top:83.98%;width:3.6%;height:3.6%;transform:translate(-50%,-50%);background-color:#3A4350;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.12.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:16.02%;top:74.69%;width:3.6%;height:3.6%;transform:translate(-50%,-50%);background-color:#3A4350;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.13.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:10.06%;top:62.98%;width:3.6%;height:3.6%;transform:translate(-50%,-50%);background-color:#3A4350;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.14.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:8.00%;top:50.00%;width:3.6%;height:3.6%;transform:translate(-50%,-50%);background-color:#3A4350;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.15.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:10.06%;top:37.02%;width:3.6%;height:3.6%;transform:translate(-50%,-50%);background-color:#3A4350;transition:background-color .45s ease,width .45s ease,height .45s ease"></span><span style="position:absolute;border-radius:50%;left:16.02%;top:25.31%;width:3.6%;height:3.6%;transform:translate(-50%,-50%);background-color:#3A4350;transition:background-color .45s ease,width .45s ease,height .45s ease"></span><span style="position:absolute;border-radius:50%;left:25.31%;top:16.02%;width:3.6%;height:3.6%;transform:translate(-50%,-50%);background-color:#3A4350;transition:background-color .45s ease,width .45s ease,height .45s ease"></span><span style="position:absolute;border-radius:50%;left:37.02%;top:10.06%;width:3.6%;height:3.6%;transform:translate(-50%,-50%);background-color:#3A4350;transition:background-color .45s ease,width .45s ease,height .45s ease"></span>
-<span style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 40px; font-weight:700; letter-spacing: -0.02em"><span data-bind="[[&quot;text&quot;,&quot;{{ready}}%&quot;]]">54%</span></span>
+<span style="position:absolute;border-radius:50%;left:50.00%;top:8.00%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F5C542;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.0.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:62.98%;top:10.06%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F5C542;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.1.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:74.69%;top:16.02%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F5C542;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.2.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:83.98%;top:25.31%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F5C542;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.3.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:89.94%;top:37.02%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F5C542;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.4.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:92.00%;top:50.00%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F5C542;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.5.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:89.94%;top:62.98%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F5C542;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.6.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:83.98%;top:74.69%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F5C542;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.7.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:74.69%;top:83.98%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F5C542;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.8.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:62.98%;top:89.94%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F5C542;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.9.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:50.00%;top:92.00%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F5C542;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.10.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:37.02%;top:89.94%;width:3.6%;height:3.6%;transform:translate(-50%,-50%);background-color:#3A4350;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.11.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:25.31%;top:83.98%;width:3.6%;height:3.6%;transform:translate(-50%,-50%);background-color:#3A4350;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.12.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:16.02%;top:74.69%;width:3.6%;height:3.6%;transform:translate(-50%,-50%);background-color:#3A4350;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.13.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:10.06%;top:62.98%;width:3.6%;height:3.6%;transform:translate(-50%,-50%);background-color:#3A4350;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.14.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:8.00%;top:50.00%;width:3.6%;height:3.6%;transform:translate(-50%,-50%);background-color:#3A4350;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.15.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:10.06%;top:37.02%;width:3.6%;height:3.6%;transform:translate(-50%,-50%);background-color:#3A4350;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.16.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:16.02%;top:25.31%;width:3.6%;height:3.6%;transform:translate(-50%,-50%);background-color:#3A4350;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.17.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:25.31%;top:16.02%;width:3.6%;height:3.6%;transform:translate(-50%,-50%);background-color:#3A4350;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.18.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:37.02%;top:10.06%;width:3.6%;height:3.6%;transform:translate(-50%,-50%);background-color:#3A4350;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{drain.19.style}}&quot;]]"></span>
+<span style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 40px; font-weight:700; letter-spacing: -0.02em"><span style="display: inline-flex; align-items: baseline"><span data-bind="[[&quot;text&quot;,&quot;{{ready}}&quot;]]">54</span><span style="font-size: 18px; color: #8E969C; margin-left: 3px">%</span></span></span>
 </div></div>
 </div>
 </div>
@@ -398,37 +406,6 @@ html{scroll-behavior:smooth}
 <span style="font-size: 14px; color: #8E969C">and more, I'm not done building.</span>
 </div>
 <a href="pro/" style="font-size: 16px; font-weight:600; text-decoration: none; color: #8EA8FF">Compare everything →</a>
-</div>
-</div>
-</section>
-
-<section style="border-top: 1px solid #141618; padding: 104px 0" aria-label="Apple Watch">
-<div class="wrap split">
-<div class="rv" style="display: flex; flex-direction: column; gap: 22px">
-<p class="label" style="color: #F5B83D">Apple Watch</p>
-<h2 class="h2">Your scores on your wrist.</h2>
-<p class="body">Target load, Readiness and Sleep score as rings on your Watch, with Recovery and Energy below. The Watch app is free. Complications for your watch face come with Pro.</p>
-<p class="body">Works on Series 6 and newer, SE 2 and newer, and every Ultra.</p>
-</div>
-<div class="rv" style="position: relative; display: flex; justify-content: center">
-<div class="glow" aria-hidden="true" style="position: absolute; inset: 10% 5%; background: radial-gradient(closest-side, rgba(245,197,66,0.16), rgba(0,0,0,0)); filter: blur(30px)"></div>
-<img src="assets/wrist-watch-app.jpg" alt="Throttle on an Apple Watch Ultra: Target load, Readiness and Sleep score as glowing rings, Recovery and active energy below." style="position: relative; display: block; width: 100%; max-width: 560px; height: auto; border-radius: 30px; border: 1px solid #2A2F33; box-shadow: 0 30px 90px rgba(0,0,0,0.7)">
-</div>
-</div>
-</section>
-
-<section style="border-top: 1px solid #141618; padding: 104px 0" aria-label="Workouts on Apple Watch">
-<div class="wrap split">
-<div class="rv" style="position: relative; display: flex; justify-content: center">
-<div class="glow" aria-hidden="true" style="position: absolute; inset: 10% 5%; background: radial-gradient(closest-side, rgba(61,220,151,0.14), rgba(0,0,0,0)); filter: blur(30px)"></div>
-<img src="assets/wrist-workout.jpg" alt="A workout running in Throttle on an Apple Watch Ultra: the line of zone dots at zone 1, heart rate, elapsed time and energy." style="position: relative; display: block; width: 100%; max-width: 560px; height: auto; border-radius: 30px; border: 1px solid #2A2F33; box-shadow: 0 30px 90px rgba(0,0,0,0.7)">
-</div>
-<div class="rv" style="display: flex; flex-direction: column; gap: 22px">
-<p class="label" style="color: #3DDC97">Workouts on Apple Watch</p>
-<h2 class="h2">Your workouts, on your wrist.</h2>
-<p class="body">Start a workout in Throttle on your Watch. Your zone sits above your heart rate the whole time. When you finish, rate your effort and see the time in each zone.</p>
-<p class="body">Want structure? Build a session on your iPhone with a warm-up, repeats and a cool-down, and send it to your Watch. Plan sessions run the same way: step by step, with a target for every step.</p>
-<p class="body" style="font-size: 15px; color: #8E969C">Recording, zones and effort are free. Your own pages, alerts and sessions come with Pro.</p>
 </div>
 </div>
 </section>
