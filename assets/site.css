@@ -161,7 +161,7 @@ footer {
   }
 
   .wordmark {
-    height: 72px;
+    height: min(72px, 18vw);
   }
 
   h1 {
@@ -479,4 +479,14 @@ footer {
     left: auto;
     right: auto;
   }
+}
+
+.page header nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 22px;
+  margin-top: 20px;
+  font-size: 15px;
+  font-weight: 600;
 }

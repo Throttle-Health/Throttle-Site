@@ -20,7 +20,7 @@ a{color:#55D6F2}a:hover{color:#9BE8F8}
 .wrap{max-width:1200px;margin:0 auto;padding:0 32px;box-sizing:border-box}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:28px 0}
 .navlinks{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
-.navlinks a{color:#8E969C;text-decoration:none;font-weight:700;font-size:15px}
+.navlinks a{color:#A4ADB4;text-decoration:none;font-weight:700;font-size:15px}
 .navlinks a:hover{color:#F5F7F8}
 .h1{font-size:clamp(44px,6vw,84px);line-height:0.98;letter-spacing:-0.035em;font-weight:700;margin:0}
 .lead{font-size:20px;line-height:1.55;color:#B4C0C7;margin:0}
@@ -28,11 +28,26 @@ a{color:#55D6F2}a:hover{color:#9BE8F8}
 .qa{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;padding:36px 0;border-top:1px solid #1E2124}
 .qa h2{margin:0;font-size:24px;line-height:1.25;font-weight:700;letter-spacing:-0.01em}
 .a{display:flex;flex-direction:column;gap:14px}
-.a p{margin:0;font-size:18px;line-height:1.6;color:#8E969C}
+.a p{margin:0;font-size:18px;line-height:1.6;color:#A4ADB4}
 .a b{color:#F5F7F8;font-weight:600}
 .pic{display:block;margin-top:6px;border-radius:18px;border:1px solid #1B2230;background:#030407}
 @media (max-width:900px){.qa{grid-template-columns:minmax(0,1fr);gap:12px;padding:28px 0}}
-@media (max-width:620px){.nav{gap:12px}.nav .navlinks{gap:14px}.nav .navlinks a{font-size:14px}.nav .navlinks a:nth-child(3){display:none}}
+.nav .navlinks{gap:0}
+.nav .navlinks a+a{margin-left:20px}
+.nav>a img{margin-right:12px}
+.nav>a{gap:0!important}
+@media (max-width:620px){
+.nav .navlinks a+a{margin-left:0}
+.wrap{padding:0 18px}
+.nav{display:grid;grid-template-columns:auto 1fr auto;gap:14px 8px;padding:18px 0}
+.nav>a{grid-area:1/1/2/3;justify-self:start}
+.nav .navlinks{display:contents}
+.nav .navlinks a{font-size:14px;grid-row:2}
+.nav .navlinks a:last-child{grid-area:1/2/2/4;justify-self:end}
+.nav .navlinks a:nth-child(2){justify-self:center}
+.nav .navlinks a:nth-child(3){justify-self:end}
+section a[href*="apps.apple.com"]{padding:0 12px!important;font-size:15px!important}
+}
 </style>
 </head>
 <body>
@@ -56,7 +71,7 @@ a{color:#55D6F2}a:hover{color:#9BE8F8}
 <p class="eyebrow" style="color: #55D6F2">Questions</p>
 <h1 class="h1">FAQ</h1>
 <p class="lead">Not in here? Mail <a href="mailto:info@throttle.health" style="text-decoration: none; font-weight:600">info@throttle.health</a> or ask on <a href="https://www.reddit.com/r/ThrottleHealth" style="text-decoration: none; font-weight:600">r/ThrottleHealth</a>.</p>
-<p style="margin: 0; font-size: 16px; line-height: 1.8; color: #8E969C"><a href="#before" style="text-decoration: none; font-weight:600">Before you download</a> · <a href="#watch" style="text-decoration: none; font-weight:600">Apple Watch</a> · <a href="#widgets" style="text-decoration: none; font-weight:600">Widgets</a> · <a href="#goals" style="text-decoration: none; font-weight:600">Goals</a> · <a href="#scores" style="text-decoration: none; font-weight:600">Scores</a> · <a href="#notifications" style="text-decoration: none; font-weight:600">Notifications</a> · <a href="#sync" style="text-decoration: none; font-weight:600">Sync and data</a> · <a href="#app" style="text-decoration: none; font-weight:600">Using the app</a></p>
+<p style="margin: 0; font-size: 16px; line-height: 1.8; color: #A4ADB4"><a href="#before" style="text-decoration: none; font-weight:600">Before you download</a> · <a href="#watch" style="text-decoration: none; font-weight:600">Apple Watch</a> · <a href="#widgets" style="text-decoration: none; font-weight:600">Widgets</a> · <a href="#goals" style="text-decoration: none; font-weight:600">Goals</a> · <a href="#scores" style="text-decoration: none; font-weight:600">Scores</a> · <a href="#notifications" style="text-decoration: none; font-weight:600">Notifications</a> · <a href="#sync" style="text-decoration: none; font-weight:600">Sync and data</a> · <a href="#app" style="text-decoration: none; font-weight:600">Using the app</a></p>
 </section>
 
 <section aria-label="Questions and answers" style="padding-bottom: 120px">
@@ -76,7 +91,7 @@ a{color:#55D6F2}a:hover{color:#9BE8F8}
 <div class="qa">
 <h2>Can Throttle make a run plan?</h2>
 <div class="a">
-<p>Yes, with Pro. Pick 5K, 10K, half marathon or marathon, a Hybrid race, or Add running next to your gym sessions. You set it up in Workouts: your current 5K or 10K time, the days you can run, the days you lift, and a race date or a number of weeks.</p>
+<p>Yes, with Pro. Train for a 5K, 10K, half marathon, marathon or Hybrid race, or add running to your gym routine. You set it up in Workouts: your current 5K or 10K time, the days you can run, the days you lift, and a race date or a number of weeks.</p>
 </div>
 </div>
 
@@ -97,7 +112,7 @@ a{color:#55D6F2}a:hover{color:#9BE8F8}
 <div class="qa">
 <h2>Can I turn plans off?</h2>
 <div class="a">
-<p>Yes. Switch plans off in Settings and Throttle stays as it was. Plans are made for adults, and not for during pregnancy.</p>
+<p>Yes. Switch plans off in Settings and Throttle stays as it was. Plans are designed for adults and aren’t intended for use during pregnancy.</p>
 </div>
 </div>
 
@@ -112,14 +127,14 @@ a{color:#55D6F2}a:hover{color:#9BE8F8}
 <h2>What’s free, and what does Pro add?</h2>
 <div class="a">
 <p><b>Free:</b> Readiness, Target load, Sleep score and Recovery with every part explained. Sleep, sleep debt, sleep need and bedtime advice. HRV, resting heart rate, vitals, stress, steps and energy. Your workouts with heart rate, zones, effort, weather and the route map. The last 7 days in the calendar, your own Today screen, the Watch app and one Readiness widget. No ads, no time limit.</p>
-<p><b>Pro:</b> all your history and trends, training load and status, intensity minutes, VO2 max, fitness age and race times, the full running stats, records, heart rate recovery, the workout replay, the Hybrid run analysis, your shoes, Moments, the journal, the Your day story on Today with a morning and evening report, every widget, Watch complications, and Siri and Shortcuts. The full list is on the <a href="../pro/" style="text-decoration: none; font-weight:600">Free and Pro</a> page.</p>
+<p><b>Pro:</b> adaptive run plans, all your history and trends, training load and status, intensity minutes, VO2 max, fitness age and race times, the full running stats, records, heart rate recovery, the workout replay, the Hybrid run analysis, your shoes, Moments, the journal, the “Your day” summary on Today with a morning and evening report, every widget, Watch complications, and Siri and Shortcuts. The full list is on the <a href="../pro/" style="text-decoration: none; font-weight:600">Free and Pro</a> page.</p>
 </div>
 </div>
 
 <div class="qa">
 <h2>What does Pro cost?</h2>
 <div class="a">
-<p>Pro starts with 14 days free. Cancel before then and you pay nothing.</p>
+<p>Pro costs €2.99 a month. Monthly and yearly subscriptions include a 14-day free trial. Cancel before the trial ends to avoid being charged.</p>
 <p>Until February 21, 2027, the yearly plan is €14.99 instead of €24.99. Get in before then and that price stays yours as long as you keep renewing.</p>
 <p>Rather pay once? Throttle Pro Lifetime is one payment, no subscription: €49.99 until February 21, 2027, then €79.99. Whatever you pick, you keep the free version.</p>
 </div>
@@ -430,7 +445,7 @@ a{color:#55D6F2}a:hover{color:#9BE8F8}
 <div style="display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; align-items: center">
 <div style="display: flex; align-items: center; gap: 12px">
 <img src="../assets/throttle-icon.svg" alt="" style="width: 32px; height: 32px; border-radius: 8px">
-<span style="font-size: 16px; color: #8E969C">Made by Robin</span>
+<span style="font-size: 16px; color: #A4ADB4">Made by Robin</span>
 </div>
 <div class="navlinks">
 <a href="../">Home</a>
