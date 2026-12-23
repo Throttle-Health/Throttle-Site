@@ -35,7 +35,6 @@ a{color:#55D6F2}a:hover{color:#9BE8F8}
 .pstep b{display:block;font-size:17px;font-weight:700;color:#F5F7F8;margin-bottom:4px}
 .pstep span{font-size:16px;line-height:1.5;color:#A4ADB4}
 @media (max-width:440px){.words{gap:16px!important;font-size:12px!important;letter-spacing:.1em!important}}
-@media (max-width:760px){.trio{grid-template-columns:repeat(2,minmax(0,1fr))!important}.trio>img{grid-column:1/-1}}
 .dotw{display:inline-flex;align-items:center}.dotw i{margin-right:8px}
 .dotw i{width:10px;height:10px;border-radius:50%;display:inline-block}
 .label{font-size:12px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;margin:0}
@@ -155,10 +154,8 @@ section a[href*="apps.apple.com"]{padding:0 12px!important;font-size:15px!import
 .hero .dotw i{width:7px;height:7px}
 #recovery .shot{border-radius:16px}
 }
-.watch-photo{position:relative;width:100%;max-width:560px;align-self:center;overflow:hidden;border-radius:30px;border:1px solid #2A2F33}
-.watch-photo::before{content:"";display:block;padding-top:61%}
-.watch-photo img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;object-position:center 62%}
 </style>
+<link rel="stylesheet" href="assets/app/images.css">
 </head>
 <body>
 <div class="t" style="background: #000000; min-height: 100vh; overflow: hidden">
@@ -204,8 +201,8 @@ section a[href*="apps.apple.com"]{padding:0 12px!important;font-size:15px!import
 <div class="wrap split">
 <div class="rv" style="display: flex; justify-content: center">
 <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; width: 100%">
-<div class="shot"><div style="padding-top: 138.3%"><img src="assets/readiness.png" alt="Readiness at 76%, with a chart showing how it changed throughout the day." loading="lazy" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; animation: none"></div></div>
-<div class="shot" style="margin-top: 56px"><div style="padding-top: 127.3%"><img src="assets/sleep-now.jpg" alt="The Sleep screen in Throttle: a Sleep score of 89 percent, above usual. Under it a card in plain words, Right where you usually are, with the heart rate of the night." loading="lazy" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; animation: none"></div></div>
+<img class="app" src="assets/app/readiness.jpg" alt="The Readiness screen in Throttle: your score as a ring and how it changed through the day." loading="lazy" decoding="async">
+<img class="app" src="assets/app/sleep.jpg" alt="The Sleep screen in Throttle: the score as a ring, and every part of it under it." loading="lazy" decoding="async" style="margin-top: 56px">
 </div>
 </div>
 <div class="rv" style="display: flex; flex-direction: column; gap: 22px">
@@ -234,14 +231,13 @@ section a[href*="apps.apple.com"]{padding:0 12px!important;font-size:15px!import
 </div>
 <div class="rv" style="position: relative; display: flex; justify-content: center">
 <div class="glow" aria-hidden="true" style="position: absolute; inset: 10% 5%; background: radial-gradient(closest-side, rgba(108,184,245,0.16), rgba(0,0,0,0)); filter: blur(30px)"></div>
-<div class="watch-photo"><img src="assets/wrist-plan-warmup.jpg" alt="A plan run on an Apple Watch Ultra: the warm-up step with 14:53 to go, the bar of every step above it, heart rate 72, Good, and Stay under 150."></div>
+<img class="app watch float" src="assets/app/watch-workout.jpg" alt="A workout running in Throttle on Apple Watch: your heart rate zone, heart rate and time." loading="lazy" decoding="async" style="position: relative">
 </div>
 </div>
-<div class="wrap rv trio" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; align-items: start; margin-top: 56px">
-<div class="shot"><div style="padding-top: 137.4%"><img src="assets/plan-ready.jpg" alt="A new Hybrid race plan in Throttle: 12 weeks to race day as columns, 3 runs a week, 33 km in the longest week, a race day goal of 3:55 per km, and the first week with short repeats, an easy run and a long run." loading="lazy" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></div></div>
-<div class="shot"><div style="padding-top: 149.2%"><img src="assets/plan-easy-run.jpg" alt="Today’s run in a Hybrid race plan, week 1 of 16: an easy run of 45 minutes with heart rate under 150, why this run, how it should feel on a scale of 1 to 10, and every step." loading="lazy" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></div></div>
-<img src="assets/wrist-plan-repeats.jpg" alt="Short repeats from a Hybrid race plan on an Apple Watch Ultra: warm up 15 minutes, 6 times hard and walk or jog, cool down 10 minutes." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto; border-radius: 30px; border: 1px solid #2A2F33; box-shadow: 0 30px 90px rgba(0,0,0,0.7)">
-</div>
+<div class="wrap rv"><div class="pair">
+<img class="app" src="assets/app/plan.jpg" alt="A new Hybrid race plan in Throttle: the weeks to race day as columns, and the first week of runs." loading="lazy" decoding="async">
+<img class="app" src="assets/app/plan-run.jpg" alt="Today’s run in a plan in Throttle: how long it takes, why this run and how it should feel." loading="lazy" decoding="async">
+</div></div>
 </section>
 
 <section id="hybrid" style="border-top: 1px solid #141618; padding: 104px 0" aria-label="How effort works">
@@ -286,7 +282,7 @@ section a[href*="apps.apple.com"]{padding:0 12px!important;font-size:15px!import
 </div></div>
 </div>
 </div>
-<div class="shot" style="margin-top: 20px; border-radius: 30px"><div style="padding-top: 54.4%"><img src="assets/plan-lift-days.jpg" alt="The run plan setup asks: Do you also lift? Monday, Tuesday, Thursday, Friday and Saturday are marked. Under it: none of your run days has fresh legs for a hard run, so every run stays easy." loading="lazy" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></div></div>
+
 </div>
 </div>
 </section>

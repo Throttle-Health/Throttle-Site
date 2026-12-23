@@ -1,0 +1,11 @@
+/* The frames of the app images (README.md, "App images"). The frame sets the size and the crop on every
+   page, so replacing a file never moves anything: an image fills its frame from the top. */
+.app{display:block;box-sizing:border-box;width:100%;height:auto;aspect-ratio:900/1240;object-fit:cover;object-position:50% 0;border-radius:38px;border:1px solid #23272B;background:#000;box-shadow:0 40px 110px rgba(0,0,0,.75)}
+.app.wide{aspect-ratio:900/497;border-radius:26px}
+.app.watch{aspect-ratio:422/514;max-width:260px;border-radius:44px;border-color:#2A2F33;box-shadow:0 0 0 6px #0B0C0D,0 30px 80px rgba(0,0,0,.7)}
+/* Slides from the top of the screen to its end and back, whatever the height of the image is. */
+.app.pan{animation:app-pan 16s ease-in-out infinite}
+@keyframes app-pan{0%,14%{object-position:50% 0}46%,62%{object-position:50% 100%}94%,100%{object-position:50% 0}}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:800px;margin:56px auto 0}
+@media(max-width:620px){.app{border-radius:18px}.app.watch{border-radius:38px}.pair{gap:12px}}
+@media(prefers-reduced-motion:reduce){.app{animation:none!important}}
