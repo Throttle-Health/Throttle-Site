@@ -135,6 +135,7 @@ html{scroll-behavior:smooth}
 section a[href*="apps.apple.com"]{padding:0 12px!important;font-size:15px!important}
 }
 </style>
+<link rel="stylesheet" href="../assets/layout.css">
 </head>
 <body>
 <div class="t" style="background: #000000; min-height: 100vh; overflow: hidden">
@@ -155,40 +156,33 @@ section a[href*="apps.apple.com"]{padding:0 12px!important;font-size:15px!import
 </nav>
 </div>
 
-<header style="padding: 64px 0 40px" aria-label="Intro">
-<div class="wrap" style="display: flex; flex-direction: column; gap: 20px; max-width: 1180px">
+<header class="wrap" aria-label="Intro">
+<div class="top">
 <p class="label" style="color: #8B9BFF">Features</p>
-<h1 class="h2" style="font-size: clamp(40px, 5.4vw, 72px)">What’s in Throttle.</h1>
-<p class="lead" style="max-width: 720px">The home page shows Readiness and how effort counts. Here’s the rest, with what’s free and what’s in Pro.</p>
+<h1 class="h1">What’s in Throttle.</h1>
+<p class="lead">The home page shows Readiness and how effort counts. Here’s the rest, with what’s free and what’s in Pro.</p>
 </div>
 </header>
 
-<section id="sleep" style="border-top: 1px solid #141618; padding: 104px 0" aria-label="Sleep">
+<section class="sec" id="sleep" aria-label="Sleep">
 <div class="wrap split">
-<div class="rv" style="display: flex; flex-direction: column; gap: 22px">
+<div class="txt rv">
 <p class="label" style="color: #8B9BFF">Sleep</p>
 <h2 class="h2">A sleep score you can check.</h2>
-<p class="body">Out of 100, and you see every part of it. So when you wake up wrecked with a decent score, you can see which part is off.</p>
-<p class="body" style="color: #F5F7F8">All free. You don’t have to train at all to use it.</p>
+<p class="body">Out of 100, and you see every part of it. So when you wake up wrecked with a decent score, you can see which part is off. All free. You don’t have to train at all to use it.</p>
 </div>
-<div class="rv" style="display: flex; justify-content: center">
-<div class="shot" style="max-width: 420px"><div style="padding-top: 169%"><img src="../assets/sleep.png" alt="The Sleep screen in Throttle: a ring of dots at 78 percent, and the parts of the score: duration, sleep debt, regularity, interruptions and heart rate dip." style="animation: none; object-fit: contain; height: 100%"></div></div>
-</div>
+<div class="vis rv"><div class="phone"><img src="../assets/screens/sleep.jpg" alt="Sleep score of 81%, sleep stages and points for each part of the score." loading="lazy" decoding="async"></div></div>
 </div>
 </section>
 
-<section id="sports" style="border-top: 1px solid #141618; padding: 104px 0" aria-label="Every workout">
+<section class="sec" id="sports" aria-label="Every workout">
 <div class="wrap split">
-<div class="rv" style="display: flex; flex-direction: column; gap: 22px">
+<div class="txt rv">
 <p class="label" style="color: #F5C842">Every workout</p>
 <h2 class="h2">Whatever you train.</h2>
 <p class="body">Every workout your Watch records lands in Throttle with heart rate, zones, effort and the weather, whether you used Throttle, Apple’s Workout app or another app. Slide your finger over a chart and it shows you that exact moment. Pro adds how fast your heart rate drops after you stop.</p>
-<div style="display: flex; gap: 8px; flex-wrap: wrap">
-<span style="font-size: 14px; font-weight:600; color: #D6DBDE; background: #17191B; padding: 8px 14px; border-radius: 999px">Strength</span><span style="font-size: 14px; font-weight:600; color: #D6DBDE; background: #17191B; padding: 8px 14px; border-radius: 999px">HIIT</span><span style="font-size: 14px; font-weight:600; color: #D6DBDE; background: #17191B; padding: 8px 14px; border-radius: 999px">Cycling</span><span style="font-size: 14px; font-weight:600; color: #D6DBDE; background: #17191B; padding: 8px 14px; border-radius: 999px">Swimming</span><span style="font-size: 14px; font-weight:600; color: #D6DBDE; background: #17191B; padding: 8px 14px; border-radius: 999px">Hiking</span><span style="font-size: 14px; font-weight:600; color: #D6DBDE; background: #17191B; padding: 8px 14px; border-radius: 999px">Rowing</span><span style="font-size: 14px; font-weight:600; color: #D6DBDE; background: #17191B; padding: 8px 14px; border-radius: 999px">Yoga</span><span style="font-size: 14px; font-weight:600; color: #D6DBDE; background: #17191B; padding: 8px 14px; border-radius: 999px">Walking</span>
 </div>
-</div>
-<div class="rv" style="display: flex; flex-direction: column; gap: 14px">
-<div role="img" aria-label="Animation: the heart rate chart of an interval workout, a line in the zone colours. A marker slides across it and the chart lights up to that point, showing the time, heart rate and zone. Example data." style="background: #0E0F10; border: 1px solid #1E2124; border-radius: 30px; padding: 26px 24px 20px; display: flex; flex-direction: column; gap: 16px; box-shadow: 0 30px 90px rgba(245,200,66,0.06)">
+<div class="vis rv"><div role="img" aria-label="Animation: the heart rate chart of an interval workout, a line in the zone colours. A marker slides across it and the chart lights up to that point, showing the time, heart rate and zone. Example data." style="background: #0E0F10; border: 1px solid #1E2124; border-radius: 30px; padding: 26px 24px 20px; display: flex; flex-direction: column; gap: 16px; box-shadow: 0 30px 90px rgba(245,200,66,0.06)">
 <div style="display: flex; justify-content: space-between; align-items: baseline"><span style="font-size: 17px; font-weight:700">Heart rate</span><span style="font-size: 12px; font-weight:600; color: #5E666C; letter-spacing: 0.1em">EXAMPLE</span></div>
 <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); text-align: center">
 <div><div style="font-size: 26px; font-weight:700">155</div><div style="font-size: 12px; color: #A4ADB4">Avg bpm</div></div>
@@ -216,58 +210,30 @@ section a[href*="apps.apple.com"]{padding:0 12px!important;font-size:15px!import
 </div>
 </div>
 <div style="display: flex; justify-content: space-between; font-size: 11px; font-weight: 700; color: #5E666C; margin-right: 36px"><span>0:00</span><span>38:00</span></div>
-</div>
-
-<div role="img" aria-label="Heart rate recovery, part of Pro: 25 beats per minute down in the first minute after the workout, from 138 to 113. Usual after similar workouts: 22. Example data." style="background: #0E0F10; border: 1px solid #1E2124; border-radius: 26px; padding: 22px 24px; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap">
-<div style="display: flex; flex-direction: column; gap: 8px; min-width: 200px; flex: 1 1 200px">
-<div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap"><span style="font-size: 17px; font-weight:700">Heart rate recovery</span><span style="font-size: 11px; font-weight:700; letter-spacing: 0.12em; color: #8EA8FF; background: rgba(79,123,255,0.14); padding: 6px 10px; border-radius: 999px">PRO</span></div>
-<div style="display: flex; align-items: baseline; gap: 8px"><span style="font-size: 34px; font-weight:700; line-height: 1">25</span><span style="font-size: 15px; color: #A4ADB4">bpm down in the first minute</span></div>
-<span style="font-size: 13px; color: #A4ADB4">Usual after similar workouts: 22</span>
-</div>
-<div style="position: relative; width: 170px; height: 84px; flex: none">
-<svg viewBox="0 0 170 84" style="position: absolute; inset: 0; width: 100%; height: 100%" aria-hidden="true">
-<path d="M14 22 C 44 24, 62 44, 92 54 S 140 62, 156 62" fill="none" stroke="#3DDC97" stroke-width="2.5" stroke-linecap="round"></path>
-<path d="M14 22 V70 M156 62 V70" stroke="#2A2F33" stroke-width="1.5" stroke-dasharray="3 3"></path>
-<circle cx="14" cy="22" r="5" fill="#0E0F10" stroke="#A8D95B" stroke-width="2.5"></circle>
-<circle cx="156" cy="62" r="5" fill="#0E0F10" stroke="#3DDC97" stroke-width="2.5"></circle>
-</svg>
-<span style="position: absolute; left: 26px; top: 12px; font-size: 13px; font-weight:600">138</span>
-<span style="position: absolute; right: 26px; top: 38px; font-size: 13px; font-weight:600">113</span>
-<span style="position: absolute; left: 2px; bottom: -6px; font-size: 11px; font-weight: 700; color: #5E666C">End</span>
-<span style="position: absolute; right: 0; bottom: -6px; font-size: 11px; font-weight: 700; color: #5E666C">1 min</span>
-</div>
-</div>
-</div>
+</div></div>
 </div>
 </section>
 
-<section id="watch" style="border-top: 1px solid #141618; padding: 104px 0" aria-label="Workouts on Apple Watch">
+<section class="sec" id="watch" aria-label="Workouts on Apple Watch">
 <div class="wrap split">
-<div class="rv" style="display: flex; flex-direction: column; gap: 22px">
+<div class="txt rv">
 <p class="label" style="color: #3DDC97">Workouts on Apple Watch</p>
 <h2 class="h2">Train with Throttle on your wrist.</h2>
 <p class="body">Throttle records workouts on your Watch now. Your zone stays on screen above your heart rate, so you always know where you are. The workout lands in Throttle with everything else and counts for Readiness and Target load right away.</p>
-<div style="display: flex; flex-direction: column">
-<div style="display: flex; flex-direction: column; gap: 4px; padding: 14px 0; border-top: none"><span style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap"><span style="font-size: 16px; font-weight:700">Start, record and rate</span></span><span style="font-size: 15px; line-height: 1.5; color: #A9B1B6">Pick a sport and go. Your heart rate and zone are live from the first second. When you finish, rate your effort and see your heart rate curve and the time in each zone.</span></div><div style="display: flex; flex-direction: column; gap: 4px; padding: 14px 0; border-top: 1px solid #1A1C1E"><span style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap"><span style="font-size: 16px; font-weight:700">Your own pages and alerts</span><span style="font-size: 11px; font-weight:700; letter-spacing: 0.12em; color: #8EA8FF; background: rgba(79,123,255,0.14); padding: 6px 10px; border-radius: 999px">PRO</span></span><span style="font-size: 15px; line-height: 1.5; color: #A9B1B6">Pick what every page shows, and get a tap or a voice for your zone, pace or every kilometre. Outdoors, a live map in zone colours.</span></div><div style="display: flex; flex-direction: column; gap: 4px; padding: 14px 0; border-top: 1px solid #1A1C1E"><span style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap"><span style="font-size: 16px; font-weight:700">From your iPhone</span><span style="font-size: 11px; font-weight:700; letter-spacing: 0.12em; color: #8EA8FF; background: rgba(79,123,255,0.14); padding: 6px 10px; border-radius: 999px">PRO</span></span><span style="font-size: 15px; line-height: 1.5; color: #A9B1B6">Start a workout from your iPhone and follow it live on your Lock Screen.</span></div><div style="display: flex; flex-direction: column; gap: 4px; padding: 14px 0; border-top: 1px solid #1A1C1E"><span style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap"><span style="font-size: 16px; font-weight:700">Your own sessions</span><span style="font-size: 11px; font-weight:700; letter-spacing: 0.12em; color: #8EA8FF; background: rgba(79,123,255,0.14); padding: 6px 10px; border-radius: 999px">PRO</span></span><span style="font-size: 15px; line-height: 1.5; color: #A9B1B6">Build intervals on your iPhone, like 4 x 1 km with rest, with a zone or pace target per step, and send them to your Watch.</span></div>
+<div class="psteps"><div class="pstep"><div><b>Start, record and rate</b><span>Pick a sport and go. Your heart rate and zone are live from the first second. When you finish, rate your effort and see your heart rate curve and the time in each zone.</span></div></div><div class="pstep"><div><b>Your own pages and alerts<span class="tag">PRO</span></b><span>Pick what every page shows, and get a tap or a voice for your zone, pace or every kilometre. Outdoors, a live map in zone colours.</span></div></div><div class="pstep"><div><b>From your iPhone<span class="tag">PRO</span></b><span>Start a workout from your iPhone and follow it live on your Lock Screen.</span></div></div><div class="pstep"><div><b>Your own sessions<span class="tag">PRO</span></b><span>Build intervals on your iPhone, like 4 x 1 km with rest, with a zone or pace target per step, and send them to your Watch.</span></div></div></div>
 </div>
-</div>
-<div class="rv" style="position: relative; display: flex; justify-content: center; align-items: center; gap: 18px">
-<div class="glow" aria-hidden="true" style="position: absolute; inset: 15% 5%; background: radial-gradient(closest-side, rgba(61,220,151,0.14), rgba(0,0,0,0)); filter: blur(30px)"></div>
-<img src="../assets/workout-builder.png" alt="Building an outdoor run in Throttle: add a warm-up, a repeat block with steps and a cool-down, then Send to Apple Watch." style="position: relative; display: block; width: 50%; max-width: 270px; height: auto; border-radius: 26px; border: 1px solid #1B2230">
-<img class="float" src="../assets/watch-summary.png" alt="The summary after a HIIT workout on Apple Watch: time, average heart rate, energy and the heart rate curve in zone colours." style="position: relative; display: block; width: 44%; max-width: 230px; height: auto; border-radius: 28px; border: 1px solid #2A2F33; box-shadow: 0 0 0 6px #0B0C0D, 0 30px 80px rgba(0,0,0,0.7)">
-</div>
+<div class="vis rv"><div class="watch turn"><img src="../assets/screens/watch.jpg" alt="An interval on Apple Watch with time remaining and the target pace range." loading="lazy" decoding="async"><img src="../assets/screens/summary.jpg" alt="Apple Watch summary showing time, distance, pace, heart rate and active energy." loading="lazy" decoding="async"></div></div>
 </div>
 </section>
 
-<section id="running" style="border-top: 1px solid #141618; padding: 104px 0" aria-label="Running">
-<div class="wrap">
-<div class="rv" style="display: flex; flex-direction: column; gap: 18px; max-width: 760px; margin-bottom: 44px">
+<section class="sec" id="running" aria-label="Running">
+<div class="wrap split">
+<div class="txt rv">
 <p class="label" style="color: #6CB8F5">Running</p>
 <h2 class="h2">For runners.</h2>
 <p class="body">Every run comes in with heart rate, zones, weather and the route map, free. Pro lets you replay the run with your heart rate along the way, and shows power, cadence, stride and ground contact next to your usual range. Training for something? A run plan from 5K to marathon or a Hybrid race checks your Readiness every morning.</p>
 </div>
-<div class="pro">
-<div class="card rv" style="background: #0E0F10; border: 1px solid #1E2124; border-radius: 30px; padding: 22px; display: flex; flex-direction: column; gap: 14px; box-shadow: 0 30px 90px rgba(108,184,245,0.07)">
+<div class="vis rv"><div class="card" style="background: #0E0F10; border: 1px solid #1E2124; border-radius: 30px; padding: 22px; display: flex; flex-direction: column; gap: 14px; box-shadow: 0 30px 90px rgba(108,184,245,0.07)">
 <div style="display: flex; justify-content: space-between; align-items: center"><span style="font-size: 17px; font-weight:700">Workout replay</span><span style="font-size: 11px; font-weight:700; letter-spacing: 0.12em; color: #8EA8FF; background: rgba(79,123,255,0.14); padding: 6px 10px; border-radius: 999px">PRO</span></div>
 <div role="img" aria-label="Animation: a run replayed at speed on a map. A glowing dot in the colour of the heart rate zone runs the route, while time, pace, heart rate and elevation follow it and the elevation profile fills. Made-up route." style="display: flex; flex-direction: column; gap: 12px">
 <div style="border-radius: 22px; overflow: hidden; background: #101416">
@@ -305,76 +271,34 @@ section a[href*="apps.apple.com"]{padding:0 12px!important;font-size:15px!import
 </div>
 </div>
 </div>
-</div>
-<div class="rv"><div class="shot" style="max-width: 560px"><div style="padding-top: 125.0%"><img src="../assets/dynamics.png" alt="Running dynamics in Throttle, each as an arc of dots with your usual range under it: cadence, stride length, ground contact, vertical oscillation, decoupling, heart rate recovery and impact load." style="--pan: -28.1%"></div></div></div>
-</div>
-<div class="pro" style="margin-top: 18px">
-<div class="rv"><div class="shot" style="max-width: 560px"><div style="padding-top: 125.0%"><img src="../assets/runs.png" alt="A run in Throttle: the comparison with your last similar run, the power chart, cadence and stride length." style="--pan: -23.2%"></div></div></div>
-<div class="rv"><div class="shot" style="max-width: 560px"><div style="padding-top: 125.0%"><img src="../assets/zones.png" alt="A workout in Throttle: the Effort rating, time in each heart rate zone, the load and the conditions." style="--pan: -3.1%"></div></div></div>
-</div>
+</div></div>
 </div>
 </section>
 
-<section id="goals" style="border-top: 1px solid #141618; padding: 104px 0" aria-label="Goals">
+<section class="sec" id="goals" aria-label="Goals">
 <div class="wrap split">
-<div class="rv" style="display: flex; flex-direction: column; gap: 18px">
-<div style="display: flex; align-items: center; gap: 12px"><p class="label" style="color: #F2A55F">Goals</p><span style="font-size: 11px; font-weight:700; letter-spacing: 0.12em; color: #8EA8FF; background: rgba(79,123,255,0.14); padding: 6px 10px; border-radius: 999px">PRO</span></div>
+<div class="txt rv">
+<p class="label" style="color: #F2A55F">Goals<span class="tag">PRO</span></p>
 <h2 class="h2">Set a goal. See how often you hit it.</h2>
 <p class="body">Steps, running distance, intensity minutes, workouts, active energy, flights climbed, daylight or food. Per day, week, month or year. Next to the field you see your own average, so you pick a number that fits you.</p>
 <p class="body">Every goal gets its own colour, so you can tell them apart at a glance. They also live on your Home Screen as a widget and on your Watch. You get a message when you reach one, never one that says you’re behind.</p>
-<p class="body">On your watch face you can add your goals as a complication, and there’s a Steps complication that shows today next to your usual day.</p>
 </div>
-<div class="rv" role="img" aria-label="Animation: two goal cards, for running and steps, each a ring of dots round its number. The colour of the running goal changes as a colour is picked from six. Example data." style="display: flex; flex-direction: column; gap: 14px">
-<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
-
-<div style="background: #06080C; border: 1px solid #1B2230; border-radius: 26px; padding: 20px 20px 18px; display: flex; flex-direction: column; gap: 4px">
-<div style="display: flex; align-items: center; gap: 9px"><img src="../assets/icons/goal-run.svg" alt="" style="width: 18px; height: 18px"><span style="font-size: 17px; font-weight:600">Running</span></div>
-<span style="font-size: 15px; color: #A4ADB4">73%</span>
-<div style="position: relative; width: 78%; margin: 2px auto 6px"><div style="position: relative; width: 100%; height: 0; padding-top: 100%">
-<span style="position:absolute;border-radius:50%;left:50.00%;top:8.00%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F28B9B;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{goals.0.dots.0.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:62.98%;top:10.06%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F28B9B;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{goals.0.dots.1.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:74.69%;top:16.02%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F28B9B;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{goals.0.dots.2.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:83.98%;top:25.31%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F28B9B;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{goals.0.dots.3.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:89.94%;top:37.02%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F28B9B;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{goals.0.dots.4.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:92.00%;top:50.00%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F28B9B;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{goals.0.dots.5.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:89.94%;top:62.98%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F28B9B;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{goals.0.dots.6.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:83.98%;top:74.69%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F28B9B;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{goals.0.dots.7.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:74.69%;top:83.98%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F28B9B;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{goals.0.dots.8.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:62.98%;top:89.94%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F28B9B;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{goals.0.dots.9.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:50.00%;top:92.00%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F28B9B;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{goals.0.dots.10.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:37.02%;top:89.94%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F28B9B;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{goals.0.dots.11.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:25.31%;top:83.98%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F28B9B;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{goals.0.dots.12.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:16.02%;top:74.69%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F28B9B;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{goals.0.dots.13.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:10.06%;top:62.98%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#F28B9B;transition:background-color .45s ease,width .45s ease,height .45s ease" data-bind="[[&quot;style&quot;,&quot;{{goals.0.dots.14.style}}&quot;]]"></span><span style="position:absolute;border-radius:50%;left:8.00%;top:50.00%;width:3.6%;height:3.6%;transform:translate(-50%,-50%);background-color:#3A4350;transition:background-color .45s ease,width .45s ease,height .45s ease"></span><span style="position:absolute;border-radius:50%;left:10.06%;top:37.02%;width:3.6%;height:3.6%;transform:translate(-50%,-50%);background-color:#3A4350;transition:background-color .45s ease,width .45s ease,height .45s ease"></span><span style="position:absolute;border-radius:50%;left:16.02%;top:25.31%;width:3.6%;height:3.6%;transform:translate(-50%,-50%);background-color:#3A4350;transition:background-color .45s ease,width .45s ease,height .45s ease"></span><span style="position:absolute;border-radius:50%;left:25.31%;top:16.02%;width:3.6%;height:3.6%;transform:translate(-50%,-50%);background-color:#3A4350;transition:background-color .45s ease,width .45s ease,height .45s ease"></span><span style="position:absolute;border-radius:50%;left:37.02%;top:10.06%;width:3.6%;height:3.6%;transform:translate(-50%,-50%);background-color:#3A4350;transition:background-color .45s ease,width .45s ease,height .45s ease"></span>
-<span style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px"><span style="font-size: 24px; font-weight:700; line-height: 1">22.0 km</span><span style="font-size: 13px; color: #A4ADB4">of 30 km</span></span>
-</div></div>
-<span style="font-size: 14px; color: #A4ADB4">This week so far</span>
-</div>
-
-<div style="background: #06080C; border: 1px solid #1B2230; border-radius: 26px; padding: 20px 20px 18px; display: flex; flex-direction: column; gap: 4px">
-<div style="display: flex; align-items: center; gap: 9px"><img src="../assets/icons/steps.svg" alt="" style="width: 18px; height: 18px"><span style="font-size: 17px; font-weight:600">Steps</span></div>
-<span style="font-size: 15px; color: #A4ADB4">84%</span>
-<div style="position: relative; width: 78%; margin: 2px auto 6px"><div style="position: relative; width: 100%; height: 0; padding-top: 100%">
-<span style="position:absolute;border-radius:50%;left:50.00%;top:8.00%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#5FD068;transition:background-color .45s ease,width .45s ease,height .45s ease"></span><span style="position:absolute;border-radius:50%;left:62.98%;top:10.06%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#5FD068;transition:background-color .45s ease,width .45s ease,height .45s ease"></span><span style="position:absolute;border-radius:50%;left:74.69%;top:16.02%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#5FD068;transition:background-color .45s ease,width .45s ease,height .45s ease"></span><span style="position:absolute;border-radius:50%;left:83.98%;top:25.31%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#5FD068;transition:background-color .45s ease,width .45s ease,height .45s ease"></span><span style="position:absolute;border-radius:50%;left:89.94%;top:37.02%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#5FD068;transition:background-color .45s ease,width .45s ease,height .45s ease"></span><span style="position:absolute;border-radius:50%;left:92.00%;top:50.00%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#5FD068;transition:background-color .45s ease,width .45s ease,height .45s ease"></span><span style="position:absolute;border-radius:50%;left:89.94%;top:62.98%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#5FD068;transition:background-color .45s ease,width .45s ease,height .45s ease"></span><span style="position:absolute;border-radius:50%;left:83.98%;top:74.69%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#5FD068;transition:background-color .45s ease,width .45s ease,height .45s ease"></span><span style="position:absolute;border-radius:50%;left:74.69%;top:83.98%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#5FD068;transition:background-color .45s ease,width .45s ease,height .45s ease"></span><span style="position:absolute;border-radius:50%;left:62.98%;top:89.94%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#5FD068;transition:background-color .45s ease,width .45s ease,height .45s ease"></span><span style="position:absolute;border-radius:50%;left:50.00%;top:92.00%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#5FD068;transition:background-color .45s ease,width .45s ease,height .45s ease"></span><span style="position:absolute;border-radius:50%;left:37.02%;top:89.94%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#5FD068;transition:background-color .45s ease,width .45s ease,height .45s ease"></span><span style="position:absolute;border-radius:50%;left:25.31%;top:83.98%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#5FD068;transition:background-color .45s ease,width .45s ease,height .45s ease"></span><span style="position:absolute;border-radius:50%;left:16.02%;top:74.69%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#5FD068;transition:background-color .45s ease,width .45s ease,height .45s ease"></span><span style="position:absolute;border-radius:50%;left:10.06%;top:62.98%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#5FD068;transition:background-color .45s ease,width .45s ease,height .45s ease"></span><span style="position:absolute;border-radius:50%;left:8.00%;top:50.00%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#5FD068;transition:background-color .45s ease,width .45s ease,height .45s ease"></span><span style="position:absolute;border-radius:50%;left:10.06%;top:37.02%;width:8%;height:8%;transform:translate(-50%,-50%);background-color:#5FD068;transition:background-color .45s ease,width .45s ease,height .45s ease"></span><span style="position:absolute;border-radius:50%;left:16.02%;top:25.31%;width:3.6%;height:3.6%;transform:translate(-50%,-50%);background-color:#3A4350;transition:background-color .45s ease,width .45s ease,height .45s ease"></span><span style="position:absolute;border-radius:50%;left:25.31%;top:16.02%;width:3.6%;height:3.6%;transform:translate(-50%,-50%);background-color:#3A4350;transition:background-color .45s ease,width .45s ease,height .45s ease"></span><span style="position:absolute;border-radius:50%;left:37.02%;top:10.06%;width:3.6%;height:3.6%;transform:translate(-50%,-50%);background-color:#3A4350;transition:background-color .45s ease,width .45s ease,height .45s ease"></span>
-<span style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px"><span style="font-size: 24px; font-weight:700; line-height: 1">8,420</span><span style="font-size: 13px; color: #A4ADB4">of 10,000</span></span>
-</div></div>
-<span style="font-size: 14px; color: #A4ADB4">Today so far</span>
-</div>
-
-</div>
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 24px; background: #0E0F10; border: 1px solid #1E2124; border-radius: 22px; flex-wrap: wrap">
-<span style="font-size: 15px; font-weight:600">Colour</span>
-<div style="display: flex; gap: 14px; align-items: center"><span style="width:22px;height:22px;border-radius:50%;flex:none;background:#F5F7F8;box-shadow:0 0 0 3px #0E0F10,0 0 0 5px rgba(0,0,0,0);transition:box-shadow .3s" data-bind="[[&quot;style&quot;,&quot;{{swatches.0.style}}&quot;]]"></span><span style="width:22px;height:22px;border-radius:50%;flex:none;background:#5FD068;box-shadow:0 0 0 3px #0E0F10,0 0 0 5px rgba(0,0,0,0);transition:box-shadow .3s" data-bind="[[&quot;style&quot;,&quot;{{swatches.1.style}}&quot;]]"></span><span style="width:22px;height:22px;border-radius:50%;flex:none;background:#6CB8F5;box-shadow:0 0 0 3px #0E0F10,0 0 0 5px rgba(0,0,0,0);transition:box-shadow .3s" data-bind="[[&quot;style&quot;,&quot;{{swatches.2.style}}&quot;]]"></span><span style="width:22px;height:22px;border-radius:50%;flex:none;background:#B79CFF;box-shadow:0 0 0 3px #0E0F10,0 0 0 5px rgba(0,0,0,0);transition:box-shadow .3s" data-bind="[[&quot;style&quot;,&quot;{{swatches.3.style}}&quot;]]"></span><span style="width:22px;height:22px;border-radius:50%;flex:none;background:#F2A55F;box-shadow:0 0 0 3px #0E0F10,0 0 0 5px rgba(0,0,0,0);transition:box-shadow .3s" data-bind="[[&quot;style&quot;,&quot;{{swatches.4.style}}&quot;]]"></span><span style="width:22px;height:22px;border-radius:50%;flex:none;background:#F28B9B;box-shadow:0 0 0 3px #0E0F10,0 0 0 5px #F28B9B;transition:box-shadow .3s" data-bind="[[&quot;style&quot;,&quot;{{swatches.5.style}}&quot;]]"></span></div>
-</div>
-</div>
-</div>
-<div class="wrap" style="margin-top: 72px; display: flex; justify-content: center; align-items: center; gap: 28px; flex-wrap: wrap">
-<img class="rv" src="../assets/goals.png" alt="The Goals tab in Throttle: goals as rings of dots, for steps and active energy, each with today so far." style="display: block; width: 100%; max-width: 420px; height: auto; border-radius: 26px; border: 1px solid #1B2230">
-<div class="rv" style="width: 46%; max-width: 215px"><img class="float" src="../assets/watch-goals.png" alt="A watch face with the Throttle Goals complication: three rings with steps, active energy and protein next to them." style="display: block; width: 100%; height: auto; border-radius: 28px; border: 1px solid #2A2F33; box-shadow: 0 0 0 6px #0B0C0D, 0 30px 80px rgba(0,0,0,0.7)"></div>
+<div class="vis rv"><div class="phone"><img src="../assets/screens/goals.jpg" alt="Daily, weekly and monthly goals with progress bars." loading="lazy" decoding="async"></div></div>
 </div>
 </section>
 
-<section id="journal" style="border-top: 1px solid #141618; padding: 104px 0" aria-label="Journal and Insights">
-<div class="wrap">
-<div class="rv" style="display: flex; flex-direction: column; gap: 18px; max-width: 760px; margin-bottom: 44px">
-<div style="display: flex; align-items: center; gap: 12px"><p class="label" style="color: #B79CFF">Journal</p><span style="font-size: 11px; font-weight:700; letter-spacing: 0.12em; color: #8EA8FF; background: rgba(79,123,255,0.14); padding: 6px 10px; border-radius: 999px">PRO</span></div>
+<section class="sec" id="journal" aria-label="Journal and Insights">
+<div class="wrap split">
+<div class="txt rv">
+<p class="label" style="color: #B79CFF">Journal<span class="tag">PRO</span></p>
 <h2 class="h2">Tag your day.</h2>
 <p class="body">Caffeine, alcohol, a late meal, sauna, travel. Tap what applies, or let Throttle tag things like a long workout automatically. After enough nights, Insights puts your average Recovery after a tag next to your other nights. It shows what goes together. It doesn’t claim what causes what.</p>
 </div>
-<div class="pro">
-<div class="rv" style="background: #0E0F10; border: 1px solid #1E2124; border-radius: 28px; padding: 18px 14px 0; overflow: hidden; max-height: 620px; -webkit-mask-image: linear-gradient(#000 78%, transparent); mask-image: linear-gradient(#000 78%, transparent)"><img src="../assets/journal.png" alt="The Journal in Throttle: tags for last night and today, such as screens before bed, late meal, alcohol, travel, sauna and cold bath." style="display: block; width: 100%; height: auto; border-radius: 18px"></div>
-<div class="rv" style="background: #0E0F10; border: 1px solid #1E2124; border-radius: 28px; padding: 18px 14px 0; overflow: hidden; max-height: 620px; -webkit-mask-image: linear-gradient(#000 78%, transparent); mask-image: linear-gradient(#000 78%, transparent)"><img src="../assets/insights.png" alt="Insights in Throttle: tags sorted into clear difference, not certain yet and not enough nights yet, each with the difference in Recovery points." style="display: block; width: 100%; height: auto; border-radius: 18px"></div>
-</div>
+<div class="vis rv"><div class="phone turn"><img src="../assets/screens/journal.jpg" alt="Journal entries with tags for the day and the previous night." loading="lazy" decoding="async"><img src="../assets/screens/insights.jpg" alt="Journal insights grouped by how certain each difference is." loading="lazy" decoding="async"></div></div>
 </div>
 </section>
 
-<section style="border-top: 1px solid #141618; padding: 120px 0; position: relative" aria-label="Download">
+<section class="sec" style="position: relative" aria-label="Download">
 <div class="glow" aria-hidden="true" style="position: absolute; left: 20%; right: 20%; top: 10%; bottom: 10%; background: radial-gradient(closest-side, rgba(79,123,255,0.20), rgba(0,0,0,0)); filter: blur(30px)"></div>
 <div class="wrap rv" style="position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 26px">
 <img src="../assets/throttle-icon.svg" alt="" style="width: 84px; height: 84px; border-radius: 20px; box-shadow: 0 0 80px rgba(79,123,255,0.5)">
