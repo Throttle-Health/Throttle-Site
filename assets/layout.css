@@ -1,0 +1,47 @@
+/* One pattern for every page. Each part has its text on the left and one visual on the right; on a phone the text comes first. */
+.wrap{max-width:1180px}
+.t .h1{font-size:clamp(36px,5vw,60px);line-height:1.04;letter-spacing:-.04em}
+.t .h2{font-size:clamp(32px,4vw,52px);line-height:1.05}
+.t .lead{font-size:19px;line-height:1.55}
+.top{display:flex;flex-direction:column;gap:20px;max-width:760px;padding:64px 0 72px}
+.sec{border-top:1px solid #141618;padding:104px 0}
+.sec .split{gap:72px;align-items:center}
+.txt{display:flex;flex-direction:column;gap:20px;max-width:560px}
+.txt .label,.head .label{display:flex;align-items:center;gap:10px}
+.head{display:flex;flex-direction:column;gap:20px;max-width:760px;margin-bottom:40px}
+.tag{font-size:11px;font-weight:700;letter-spacing:.12em;color:#8EA8FF;background:rgba(79,123,255,.14);padding:5px 9px;border-radius:999px}
+.psteps .tag{display:inline-block;margin:0 0 0 10px;font-size:11px;line-height:1.2;color:#8EA8FF;vertical-align:2px}
+
+/* The visual. Every iPhone screen is whole and equally large, and so is every Watch screen and every moving example. */
+.vis{width:100%;max-width:400px;margin:0 auto}
+.phone,.watch{position:relative;box-sizing:border-box;margin:0 auto;overflow:hidden;background:#000;border:1px solid #2A2F33;box-shadow:0 0 0 7px #0B0C0D,0 0 0 8px #2A2F33,0 40px 110px rgba(0,0,0,.75)}
+.phone{width:290px;max-width:100%;aspect-ratio:1320/2868;border-radius:42px}
+.watch{width:250px;max-width:100%;aspect-ratio:422/514;border-radius:54px}
+.phone img,.watch img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover}
+/* Two screens in one frame take turns. Without motion only the first shows. */
+.turn img+img{opacity:0;animation:turn 12s ease-in-out infinite}
+.turn:hover img+img{animation-play-state:paused}
+@keyframes turn{0%,44%{opacity:0}50%,94%{opacity:1}100%{opacity:0}}
+.vis .ecard{padding:26px}
+.vis .rstats{grid-template-columns:repeat(2,minmax(0,1fr))}
+
+/* Screens between the answers of the FAQ. */
+.pic{height:auto;max-width:100%}
+.pic.p{width:240px;border-radius:32px}
+.pic.w{width:200px;border-radius:40px}
+.pic.c{width:240px;border-radius:24px}
+
+@media(max-width:960px){.sec .split{gap:48px}.txt{max-width:none}}
+@media(max-width:620px){
+.t .h1{font-size:min(9vw,40px)}.t .h2{font-size:32px}
+.t .lead,.t .hero .lead,.t .body{font-size:17px;line-height:1.55}
+.top{padding:36px 0 48px}
+.t .sec,.t section.sec[aria-label]{padding:64px 0!important}
+.phone{width:260px}.watch{width:220px}
+}
+
+/* The short list under a text. */
+.psteps{display:flex;flex-direction:column;border-top:1px solid #1A1C1E}
+.pstep{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid #1A1C1E}
+.pstep b{display:block;font-size:17px;font-weight:700;color:#F5F7F8;margin-bottom:4px}
+.pstep div>span{font-size:16px;line-height:1.5;color:#A4ADB4}
