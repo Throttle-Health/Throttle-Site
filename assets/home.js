@@ -124,12 +124,11 @@ class Component {
       diffs: [
         { n: '01', name: 'Scores show their working', text: 'You see every change in Readiness and every part of your sleep score. No black box.' },
         { n: '02', name: 'Effort counts', text: 'Strength and HIIT sessions get the load your effort says they had, not only what heart rate saw.' },
-        { n: '03', name: 'The core is free', text: 'Readiness, Target load, Sleep score and Recovery are free, with no time limit. And they stay free.' },
+        { n: '03', name: 'The core is free', text: 'Readiness, Target load, Sleep score and Recovery are free, with no time limit.' },
         { n: '04', name: 'Pro is cheap', text: '\u20ac19.99 a year or \u20ac2.99 a month, with 14 days to try it first.' },
         { n: '05', name: 'No account', text: 'Nothing to sign up for. Your health data and scores stay on your iPhone.' },
         { n: '06', name: 'Works on older Watches', text: 'Series 6 and newer, SE 2 and newer, and every Ultra. You don\u2019t need this year\u2019s Watch.' }
       ],
-      soon: ['Export', 'Share cards', 'Yearly recap'],
       gauges: [
         { name: 'Cadence', value: '172', unit: 'spm', usual: 'Usual 166 to 176', dot: gd('#F28BC4'), dots: this.gauge(7, 12, 10, '#F28BC4', 150) },
         { name: 'Stride length', value: '1.18', unit: 'm', usual: 'Usual 1.08 to 1.24', dot: gd('#6CB8F5'), dots: this.gauge(6, 11, 9, '#6CB8F5', 150) },
